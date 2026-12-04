@@ -1,6 +1,16 @@
 {
   "owner": "OctopusDeploy",
   "repo": "deploy-release-action",
-  "version": "",
-  "url": "https://github.com/OctopusDeploy/deploy-release-action"
+  "version": "v4.2.9",
+  "commit_sha": "b34b340ad7d2260926ed6c6cbe37cb7f24c02fda",
+  "url": "https://github.com/OctopusDeploy/deploy-release-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/OctopusDeploy/deploy-release-action/v4.2.9/sha256-a9e75bab094f1e2ca6da19834e750e9c9d9284f67a06ae45f77f2c2d6d818354.tar.gz",
+    "sha256": "a9e75bab094f1e2ca6da19834e750e9c9d9284f67a06ae45f77f2c2d6d818354",
+    "size_bytes": 436787
+  }
 }
